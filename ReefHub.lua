@@ -22,7 +22,7 @@ ScreenGui.IgnoreGuiInset = true
 
 ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
 
-local hui = gethui()
+local hui = Players.LocalPlayer:WaitForChild("PlayerGui")
 
 ScreenGui.Parent = hui
 
