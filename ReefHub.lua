@@ -26,535 +26,7 @@ local hui = gethui()
 
 ScreenGui.Parent = hui
 
-local connection = RunService.RenderStepped:Connect(function(deltaTime)
-Frame47.Position = UDim2.fromOffset(296.3125, 47.032337409688985)
-
-Frame48.Position = UDim2.fromOffset(5.5, 5.5446385013168804)
-
-Frame14.Position = UDim2.new(0.95491772731683533, -2.1908402692475772, 1.1, 0)
-
-Frame37.Position = UDim2.new(0.76151126915228895, 2.2343523051948031, -0.078356062934928916, 0)
-
-Frame103.Size = UDim2.fromOffset(5, 18.413510578531202)
-
-Frame104.Size = UDim2.fromOffset(5, 18.058089177913846)
-
-Frame105.Size = UDim2.fromOffset(5, 17.741234075742994)
-
-Frame106.Size = UDim2.fromOffset(5, 17.469716337269997)
-
-Frame107.Size = UDim2.fromOffset(5, 17.249572077136921)
-
-Frame108.Size = UDim2.fromOffset(5, 17.085996050570849)
-
-Frame109.Size = UDim2.fromOffset(5, 16.983249363469337)
-
-Frame110.Size = UDim2.fromOffset(5, 16.944582873320979)
-
-Frame111.Size = UDim2.fromOffset(5, 16.972177588307741)
-
-Frame112.Size = UDim2.fromOffset(5, 17.0671030852304)
-
-Frame113.Size = UDim2.fromOffset(5, 17.229294662921824)
-
-Frame114.Size = UDim2.fromOffset(5, 17.457549631695155)
-
-Frame115.Size = UDim2.fromOffset(5, 17.749542816449861)
-
-Frame116.Size = UDim2.fromOffset(5, 18.101861026777566)
-
-Frame117.Size = UDim2.fromOffset(5, 18.510055927244466)
-
-Frame118.Size = UDim2.fromOffset(5, 18.968714430381091)
-
-Frame119.Size = UDim2.fromOffset(5, 19.471545439026816)
-
-Frame120.Size = UDim2.fromOffset(5, 20.011481488548544)
-
-Frame121.Size = UDim2.fromOffset(5, 20.58079358774232)
-
-Frame122.Size = UDim2.fromOffset(5, 21.171217334181424)
-
-Frame123.Size = UDim2.fromOffset(5, 21.77408818915934)
-
-Frame124.Size = UDim2.fromOffset(5, 22.380483642409974)
-
-Frame125.Size = UDim2.fromOffset(5, 22.981369880086149)
-
-Frame126.Size = UDim2.fromOffset(5, 23.567750493011879)
-
-Frame127.Size = UDim2.fromOffset(5, 24.130814727285923)
-
-Frame128.Size = UDim2.fromOffset(5, 24.662082786495439)
-
-Frame129.Size = UDim2.fromOffset(5, 25.153545743978796)
-
-Frame130.Size = UDim2.fromOffset(5, 25.597797713928369)
-
-Frame131.Size = UDim2.fromOffset(5, 25.988158060123968)
-
-Frame132.Size = UDim2.fromOffset(5, 26.318781588544265)
-
-Frame133.Size = UDim2.fromOffset(5, 26.584754872192132)
-
-Frame134.Size = UDim2.fromOffset(5, 26.782177089783172)
-
-Frame135.Size = UDim2.fromOffset(5, 26.908224020548619)
-
-Frame136.Size = UDim2.fromOffset(5, 26.961194120899297)
-
-Frame137.Size = UDim2.fromOffset(5, 26.940535910304092)
-
-Frame138.Size = UDim2.fromOffset(5, 26.846856208367122)
-
-Frame139.Size = UDim2.fromOffset(5, 26.68190908743507)
-
-Frame140.Size = UDim2.fromOffset(5, 26.448565729692568)
-
-Frame141.Size = UDim2.fromOffset(5, 26.150765699133153)
-
-Frame142.Size = UDim2.fromOffset(5, 25.793450451604375)
-
-Frame143.Size = UDim2.fromOffset(5, 25.382480205041336)
-
-Frame144.Size = UDim2.fromOffset(5, 24.924535571981711)
-
-Frame145.Size = UDim2.fromOffset(5, 24.427005612774789)
-
-Frame146.Size = UDim2.fromOffset(5, 23.897864196233456)
-
-Frame147.Size = UDim2.fromOffset(5, 23.345536750981704)
-
-Frame148.Size = UDim2.fromOffset(5, 22.778759652106373)
-
-Frame149.Size = UDim2.fromOffset(5, 22.206434611210561)
-
-Frame150.Size = UDim2.fromOffset(5, 21.637480521505644)
-
-Frame151.Size = UDim2.fromOffset(5, 21.080685251761786)
-
-Frame152.Size = UDim2.fromOffset(5, 20.544559883054031)
-
-Frame153.Size = UDim2.fromOffset(5, 20.037197840292219)
-
-Frame154.Size = UDim2.fromOffset(5, 19.566141287218912)
-
-Frame155.Size = UDim2.fromOffset(5, 19.138257030308019)
-
-Frame156.Size = UDim2.fromOffset(5, 18.759624015879922)
-
-Frame157.Size = UDim2.fromOffset(5, 18.435434308487984)
-
-Frame158.Size = UDim2.fromOffset(5, 18.169909210539593)
-
-Frame159.Size = UDim2.fromOffset(5, 17.966231927045186)
-
-Frame160.Size = UDim2.fromOffset(5, 17.826497899661859)
-
-Frame161.Size = UDim2.fromOffset(5, 17.751683635538654)
-
-Frame162.Size = UDim2.fromOffset(5, 17.741634543918938)
-
-Frame163.Size = UDim2.fromOffset(5, 17.795071972287619)
-
-Frame164.Size = UDim2.fromOffset(5, 17.909619309489081)
-
-Frame165.Size = UDim2.fromOffset(5, 18.081846701160103)
-
-Frame166.Size = UDim2.fromOffset(5, 18.307333608457618)
-
-Frame167.Size = UDim2.fromOffset(5, 18.580748139719859)
-
-Frame168.Size = UDim2.fromOffset(5, 18.895941801467245)
-
-Frame169.Size = UDim2.fromOffset(5, 19.246058054807182)
-
-Frame170.Size = UDim2.fromOffset(5, 19.623652830248027)
-
-Frame171.Size = UDim2.fromOffset(5, 20.020824952085796)
-
-Frame172.Size = UDim2.fromOffset(5, 20.42935425630948)
-
-Frame173.Size = UDim2.fromOffset(5, 20.840845056197221)
-
-Frame174.Size = UDim2.fromOffset(5, 21.246872519638796)
-
-Frame175.Size = UDim2.fromOffset(5, 21.639129473238512)
-
-Frame176.Size = UDim2.fromOffset(5, 22.009571141252653)
-
-Frame177.Size = UDim2.fromOffset(5, 22.350555362517518)
-
-Frame178.Size = UDim2.fromOffset(5, 22.654975905130339)
-
-Frame179.Size = UDim2.fromOffset(5, 22.916386615465527)
-
-Frame180.Size = UDim2.fromOffset(5, 23.129114293169675)
-
-Frame181.Size = UDim2.fromOffset(5, 23.288358374460653)
-
-Frame182.Size = UDim2.fromOffset(5, 23.390275729142097)
-
-Frame183.Size = UDim2.fromOffset(5, 23.432049128467064)
-
-Frame184.Size = UDim2.fromOffset(5, 23.411938217093617)
-
-Frame185.Size = UDim2.fromOffset(5, 23.329312118210439)
-
-Frame186.Size = UDim2.fromOffset(5, 23.18466311147683)
-
-Frame187.Size = UDim2.fromOffset(5, 22.979601143475954)
-
-Frame188.Size = UDim2.fromOffset(5, 22.716829254519912)
-
-Frame189.Size = UDim2.fromOffset(5, 22.400100328397222)
-
-Frame190.Size = UDim2.fromOffset(5, 22.034155887569341)
-
-Frame78.Position = UDim2.fromOffset(415.45649254110583, 161.52276296233291)
-
-Frame78.Rotation = -4.7964747729087351
-
-Frame79.Position = UDim2.fromOffset(414.44433822328403, 148.56244254392658)
-
-Frame79.Rotation = -4.1345854690751516
-
-Frame80.Position = UDim2.fromOffset(413.94080698670177, 135.57945277307712)
-
-Frame80.Rotation = -0.30749803161710471
-
-Frame81.Position = UDim2.fromOffset(414.59515881209887, 122.6161917233182)
-
-Frame81.Rotation = 6.0868777550048589
-
-UIGradient2.Rotation = 265.3125
-
-Frame5.Position = UDim2.new(0.87195342638940332, 2.3697619429450518, 1.1, 0)
-
-Frame19.Position = UDim2.new(0.16041861407076241, 7.1452219923962099, 1.1, 0)
-
-Frame31.BackgroundTransparency = 0.86711265492459255
-
-Frame41.Position = UDim2.new(0.23139336042608027, -7.3775292407106132, 0.45956178804783454, 0)
-
-Frame21.Position = UDim2.new(0.68253887929512047, -7.1740526169409895, -0.0070147176836967695, 0)
-
-ImageLabel.Position = UDim2.fromOffset(220, 78.574588923599038)
-
-Frame72.Position = UDim2.fromOffset(397.86085337371958, 160.00121020301228)
-
-Frame72.Rotation = -0.99661455734004489
-
-Frame73.Position = UDim2.fromOffset(398.08291606727192, 144.01057907706502)
-
-Frame73.Rotation = 2.5878509792621216
-
-Frame74.Position = UDim2.fromOffset(399.5442803237467, 128.09474512346338)
-
-Frame74.Rotation = 7.904328027767475
-
-Frame75.Position = UDim2.fromOffset(402.44191672278311, 112.3753012359149)
-
-Frame75.Rotation = 12.984366475994209
-
-Frame76.Position = UDim2.fromOffset(406.37750366265664, 96.87086139037504)
-
-Frame76.Rotation = 15.501475081579608
-
-Frame77.Position = UDim2.fromOffset(410.39753525727269, 81.386375776063232)
-
-Frame77.Rotation = 13.605815445537619
-
-Frame191.Size = UDim2.fromOffset(5, 11.959860108060262)
-
-Frame192.Size = UDim2.fromOffset(5, 12.243981297252098)
-
-Frame193.Size = UDim2.fromOffset(5, 12.550200231666663)
-
-Frame194.Size = UDim2.fromOffset(5, 12.873883783118901)
-
-Frame195.Size = UDim2.fromOffset(5, 13.210187849389953)
-
-Frame196.Size = UDim2.fromOffset(5, 13.554117992385581)
-
-Frame197.Size = UDim2.fromOffset(5, 13.900591888562884)
-
-Frame198.Size = UDim2.fromOffset(5, 14.244502832087038)
-
-Frame199.Size = UDim2.fromOffset(5, 14.580783518476251)
-
-Frame200.Size = UDim2.fromOffset(5, 14.904469333134502)
-
-Frame201.Size = UDim2.fromOffset(5, 15.210760375198397)
-
-Frame202.Size = UDim2.fromOffset(5, 15.495081462464231)
-
-Frame203.Size = UDim2.fromOffset(5, 15.753139387628103)
-
-Frame204.Size = UDim2.fromOffset(5, 15.980976729369633)
-
-Frame205.Size = UDim2.fromOffset(5, 16.175021563536429)
-
-Frame206.Size = UDim2.fromOffset(5, 16.332132469336958)
-
-Frame207.Size = UDim2.fromOffset(5, 16.449638282423429)
-
-Frame208.Size = UDim2.fromOffset(5, 16.525372110355079)
-
-Frame209.Size = UDim2.fromOffset(5, 16.557699195406762)
-
-Frame210.Size = UDim2.fromOffset(5, 16.545538284187291)
-
-Frame211.Size = UDim2.fromOffset(5, 16.488376242156818)
-
-Frame212.Size = UDim2.fromOffset(5, 16.386275732930791)
-
-Frame213.Size = UDim2.fromOffset(5, 16.239875866241608)
-
-Frame214.Size = UDim2.fromOffset(5, 16.050385803581687)
-
-Frame215.Size = UDim2.fromOffset(5, 15.819571395844296)
-
-Frame216.Size = UDim2.fromOffset(5, 15.549735011679239)
-
-Frame217.Size = UDim2.fromOffset(5, 15.243688797769046)
-
-Frame218.Size = UDim2.fromOffset(5, 14.904721691810082)
-
-Frame219.Size = UDim2.fromOffset(5, 14.536560584689706)
-
-Frame220.Size = UDim2.fromOffset(5, 14.143326099269501)
-
-Frame221.Size = UDim2.fromOffset(5, 13.729483518458343)
-
-Frame222.Size = UDim2.fromOffset(5, 13.299789454097647)
-
-Frame223.Size = UDim2.fromOffset(5, 12.859234899873661)
-
-Frame224.Size = UDim2.fromOffset(5, 12.412985355391902)
-
-Frame225.Size = UDim2.fromOffset(5, 11.966318744166189)
-
-Frame226.Size = UDim2.fromOffset(5, 11.524561875157612)
-
-Frame227.Size = UDim2.fromOffset(5, 11.093026215322354)
-
-Frame228.Size = UDim2.fromOffset(5, 10.676943749174754)
-
-Frame229.Size = UDim2.fromOffset(5, 10.281403700540697)
-
-Frame230.Size = UDim2.fromOffset(5, 9.9112908814746223)
-
-Frame231.Size = UDim2.fromOffset(5, 9.5712264138651779)
-
-Frame232.Size = UDim2.fromOffset(5, 9.2655115407934296)
-
-Frame233.Size = UDim2.fromOffset(5, 8.9980752075779229)
-
-Frame234.Size = UDim2.fromOffset(5, 8.7724260470902493)
-
-Frame235.Size = UDim2.fromOffset(5, 8.5916093509018072)
-
-Frame236.Size = UDim2.fromOffset(5, 8.4581695477665768)
-
-Frame237.Size = UDim2.fromOffset(5, 8.3741186445823228)
-
-Frame238.Size = UDim2.fromOffset(5, 8.3409110131046731)
-
-Frame239.Size = UDim2.fromOffset(5, 8.3594248291839062)
-
-Frame240.Size = UDim2.fromOffset(5, 8.4299503910767672)
-
-Frame241.Size = UDim2.fromOffset(5, 8.5521854604248215)
-
-Frame242.Size = UDim2.fromOffset(5, 8.7252376847890059)
-
-Frame243.Size = UDim2.fromOffset(5, 8.9476340752105372)
-
-Frame244.Size = UDim2.fromOffset(5, 9.2173374271633683)
-
-Frame245.Size = UDim2.fromOffset(5, 9.5317694895013645)
-
-Frame246.Size = UDim2.fromOffset(5, 9.8878406045962048)
-
-Frame247.Size = UDim2.fromOffset(5, 10.281985464793673)
-
-Frame248.Size = UDim2.fromOffset(5, 10.710204556529497)
-
-Frame249.Size = UDim2.fromOffset(5, 11.168110794833156)
-
-Frame250.Size = UDim2.fromOffset(5, 11.650980788337725)
-
-Frame251.Size = UDim2.fromOffset(5, 12.153810119063069)
-
-Frame252.Size = UDim2.fromOffset(5, 12.671371972822374)
-
-Frame253.Size = UDim2.fromOffset(5, 13.198278415704449)
-
-Frame254.Size = UDim2.fromOffset(5, 13.729043580193034)
-
-Frame255.Size = UDim2.fromOffset(5, 14.258148001486139)
-
-Frame256.Size = UDim2.fromOffset(5, 14.780103330750148)
-
-Frame257.Size = UDim2.fromOffset(5, 15.289516647552357)
-
-Frame258.Size = UDim2.fromOffset(5, 15.781153598615937)
-
-Frame259.Size = UDim2.fromOffset(5, 16.249999604273604)
-
-Frame260.Size = UDim2.fromOffset(5, 16.691318397388383)
-
-Frame261.Size = UDim2.fromOffset(5, 17.100707191778895)
-
-Frame262.Size = UDim2.fromOffset(5, 17.474147817942765)
-
-Frame263.Size = UDim2.fromOffset(5, 17.808053212621751)
-
-Frame264.Size = UDim2.fromOffset(5, 18.099308704907447)
-
-Frame265.Size = UDim2.fromOffset(5, 18.345307604467592)
-
-Frame266.Size = UDim2.fromOffset(5, 18.543980666320394)
-
-Frame267.Size = UDim2.fromOffset(5, 18.693819080565394)
-
-Frame268.Size = UDim2.fromOffset(5, 18.793890713700581)
-
-Frame269.Size = UDim2.fromOffset(5, 18.843849409670597)
-
-Frame270.Size = UDim2.fromOffset(5, 18.843937242615386)
-
-Frame271.Size = UDim2.fromOffset(5, 18.794979698409076)
-
-Frame272.Size = UDim2.fromOffset(5, 18.698373847466566)
-
-Frame273.Size = UDim2.fromOffset(5, 18.556069655918325)
-
-Frame274.Size = UDim2.fromOffset(5, 18.370544665089572)
-
-Frame275.Size = UDim2.fromOffset(5, 18.144772349267221)
-
-Frame276.Size = UDim2.fromOffset(5, 17.882184538029406)
-
-Frame277.Size = UDim2.fromOffset(5, 17.586628361026182)
-
-Frame278.Size = UDim2.fromOffset(5, 17.262318239170607)
-
-Frame22.Position = UDim2.new(0.78409497207364809, -7.8574299431369505, 1.1, 0)
-
-Frame68.Position = UDim2.fromOffset(49.649644404171305, 161.00877328672061)
-
-Frame68.Rotation = -2.8688982228423683
-
-Frame69.Position = UDim2.fromOffset(48.438584468094092, 147.07066324070288)
-
-Frame69.Rotation = -7.0628344125708944
-
-Frame70.Position = UDim2.fromOffset(46.266913677835007, 133.24763513295099)
-
-Frame70.Rotation = -10.794144230168245
-
-Frame71.Position = UDim2.fromOffset(43.504777499768387, 119.52356319562224)
-
-Frame71.Rotation = -11.96475550448317
-
-Frame3.Position = UDim2.new(0.93549368632063856, -6.8306627087149794, 1.1, 0)
-
-Frame62.Position = UDim2.fromOffset(30.421260412545603, 160.51184003477343)
-
-Frame62.Rotation = 3.2198870547964202
-
-Frame63.Position = UDim2.fromOffset(30.963100831282233, 145.52464943471765)
-
-Frame63.Rotation = 0.92120308155995434
-
-Frame64.Position = UDim2.fromOffset(30.550028087126446, 130.54462857518908)
-
-Frame64.Rotation = -4.0802546132936595
-
-Frame65.Position = UDim2.fromOffset(28.663644239310923, 115.68663905687846)
-
-Frame65.Rotation = -10.390971011359376
-
-Frame66.Position = UDim2.fromOffset(25.277410428248505, 101.09057703228841)
-
-Frame66.Rotation = -15.731739450801095
-
-Frame67.Position = UDim2.fromOffset(20.966723938753155, 86.725576010870057)
-
-Frame67.Rotation = -17.675429868530045
-
-Frame8.Position = UDim2.new(0.30709419242215935, -4.9965647949226764, 0.31219453063363356, 0)
-
-Frame34.BackgroundTransparency = 0.83000042403607965
-
-Frame52.Position = UDim2.fromOffset(187.4375, 90.99058157240286)
-
-Frame53.Position = UDim2.fromOffset(24.3, 7.1220218537860509)
-
-Frame46.Position = UDim2.new(0.15040269579086796, 2.6840278396619652, 1.1, 0)
-
-Frame45.Position = UDim2.new(0.38000046842952151, 7.9643055261841917, 1.1, 0)
-
-Frame11.Position = UDim2.new(0.85235449133641261, 2.9682197852047736, 1.1, 0)
-
-Frame32.BackgroundTransparency = 0.94794983787420595
-
-Frame44.Position = UDim2.new(0.29684703446404703, 4.7529899763252068, 1.1, 0)
-
-Frame6.Position = UDim2.new(0.34233653293980487, -0.52867862369048313, 1.1, 0)
-
-Frame35.Position = UDim2.new(0.87153818516954029, 2.4474845285675242, 1.1, 0)
-
-Frame40.Position = UDim2.new(0.87406683736711288, -3.8225114468181141, -0.037985132043250935, 0)
-
-Frame16.Position = UDim2.new(0.55610806918418698, -5.7715726326614458, 1.1, 0)
-
-Frame42.Position = UDim2.new(0.19110834196428989, -5.0269469716369866, 1.1, 0)
-
-Frame36.Position = UDim2.new(0.95088547773946619, 1.7623612402264581, 1.1, 0)
-
-Frame38.Position = UDim2.new(0.61888481984396315, 0.26684013844963406, 1.1, 0)
-
-Frame39.Position = UDim2.new(0.65114936884921104, -7.4719208645061261, 1.1, 0)
-
-Frame43.Position = UDim2.new(0.5175516031349241, -7.9688906705697278, 1.1, 0)
-
-Frame57.Position = UDim2.fromOffset(379.1875, 109.00882957618897)
-
-Frame58.Position = UDim2.fromOffset(3.75, 5.3258496221976923)
-
-Frame18.Position = UDim2.new(0.97913044079757761, 3.1179766667151934, 1.1, 0)
-
-Frame24.Position = UDim2.new(0.9665253369406045, 7.2885598793925137, 1.1, 0)
-
-Frame17.Position = UDim2.new(0.32000769077147923, 4.6312619119220484, 0.045388289487111599, 0)
-
-Frame15.Position = UDim2.new(0.37778016338930392, -7.8229317765891242, 0.1362354612120904, 0)
-
-Frame30.BackgroundTransparency = 0.83794797892981021
-
-Frame23.Position = UDim2.new(0.42181932124017324, 5.7748680002252994, 1.1, 0)
-
-Frame20.Position = UDim2.new(0.75691514263335213, 1.6145815879847891, 1.1, 0)
-
-Frame13.Position = UDim2.new(0.28168050024772978, -3.2796140720956188, 1.1, 0)
-
-Frame10.Position = UDim2.new(0.96317394251304478, -7.6222369252264155, 0.068848610679904443, 0)
-
-Frame7.Position = UDim2.new(0.40170297138737793, 7.8441592810165197, -0.083884824242421, 0)
-
-Frame33.BackgroundTransparency = 0.89795430996458814
-
-Frame4.Position = UDim2.new(0.29572827687018216, 4.0480137435240007, 0.067907065073969375, 0)
-
-Frame29.BackgroundTransparency = 0.92630057773910468
-
-Frame9.Position = UDim2.new(0.53907065458507342, 4.0895100330136014, 1.1, 0)
-
-Frame12.Position = UDim2.new(0.17787389035640094, 4.4828919454361227, 1.1, 0)
-end)
+local connection
 
 _G.ReefHubLifetimeLoader = {
 Unload = function(arg, arg2)
@@ -41363,3 +40835,534 @@ tween4:Play()
 local tween5 = TweenService:Create(Frame26, TweenInfo.new(0.5, Enum.EasingStyle.Quint, Enum.EasingDirection.Out), { Position = UDim2.fromScale(0.5, 0.5) })
 
 tween5:Play()
+
+
+connection = RunService.RenderStepped:Connect(function(deltaTime)
+Frame47.Position = UDim2.fromOffset(296.3125, 47.032337409688985)
+
+Frame48.Position = UDim2.fromOffset(5.5, 5.5446385013168804)
+
+Frame14.Position = UDim2.new(0.95491772731683533, -2.1908402692475772, 1.1, 0)
+
+Frame37.Position = UDim2.new(0.76151126915228895, 2.2343523051948031, -0.078356062934928916, 0)
+
+Frame103.Size = UDim2.fromOffset(5, 18.413510578531202)
+
+Frame104.Size = UDim2.fromOffset(5, 18.058089177913846)
+
+Frame105.Size = UDim2.fromOffset(5, 17.741234075742994)
+
+Frame106.Size = UDim2.fromOffset(5, 17.469716337269997)
+
+Frame107.Size = UDim2.fromOffset(5, 17.249572077136921)
+
+Frame108.Size = UDim2.fromOffset(5, 17.085996050570849)
+
+Frame109.Size = UDim2.fromOffset(5, 16.983249363469337)
+
+Frame110.Size = UDim2.fromOffset(5, 16.944582873320979)
+
+Frame111.Size = UDim2.fromOffset(5, 16.972177588307741)
+
+Frame112.Size = UDim2.fromOffset(5, 17.0671030852304)
+
+Frame113.Size = UDim2.fromOffset(5, 17.229294662921824)
+
+Frame114.Size = UDim2.fromOffset(5, 17.457549631695155)
+
+Frame115.Size = UDim2.fromOffset(5, 17.749542816449861)
+
+Frame116.Size = UDim2.fromOffset(5, 18.101861026777566)
+
+Frame117.Size = UDim2.fromOffset(5, 18.510055927244466)
+
+Frame118.Size = UDim2.fromOffset(5, 18.968714430381091)
+
+Frame119.Size = UDim2.fromOffset(5, 19.471545439026816)
+
+Frame120.Size = UDim2.fromOffset(5, 20.011481488548544)
+
+Frame121.Size = UDim2.fromOffset(5, 20.58079358774232)
+
+Frame122.Size = UDim2.fromOffset(5, 21.171217334181424)
+
+Frame123.Size = UDim2.fromOffset(5, 21.77408818915934)
+
+Frame124.Size = UDim2.fromOffset(5, 22.380483642409974)
+
+Frame125.Size = UDim2.fromOffset(5, 22.981369880086149)
+
+Frame126.Size = UDim2.fromOffset(5, 23.567750493011879)
+
+Frame127.Size = UDim2.fromOffset(5, 24.130814727285923)
+
+Frame128.Size = UDim2.fromOffset(5, 24.662082786495439)
+
+Frame129.Size = UDim2.fromOffset(5, 25.153545743978796)
+
+Frame130.Size = UDim2.fromOffset(5, 25.597797713928369)
+
+Frame131.Size = UDim2.fromOffset(5, 25.988158060123968)
+
+Frame132.Size = UDim2.fromOffset(5, 26.318781588544265)
+
+Frame133.Size = UDim2.fromOffset(5, 26.584754872192132)
+
+Frame134.Size = UDim2.fromOffset(5, 26.782177089783172)
+
+Frame135.Size = UDim2.fromOffset(5, 26.908224020548619)
+
+Frame136.Size = UDim2.fromOffset(5, 26.961194120899297)
+
+Frame137.Size = UDim2.fromOffset(5, 26.940535910304092)
+
+Frame138.Size = UDim2.fromOffset(5, 26.846856208367122)
+
+Frame139.Size = UDim2.fromOffset(5, 26.68190908743507)
+
+Frame140.Size = UDim2.fromOffset(5, 26.448565729692568)
+
+Frame141.Size = UDim2.fromOffset(5, 26.150765699133153)
+
+Frame142.Size = UDim2.fromOffset(5, 25.793450451604375)
+
+Frame143.Size = UDim2.fromOffset(5, 25.382480205041336)
+
+Frame144.Size = UDim2.fromOffset(5, 24.924535571981711)
+
+Frame145.Size = UDim2.fromOffset(5, 24.427005612774789)
+
+Frame146.Size = UDim2.fromOffset(5, 23.897864196233456)
+
+Frame147.Size = UDim2.fromOffset(5, 23.345536750981704)
+
+Frame148.Size = UDim2.fromOffset(5, 22.778759652106373)
+
+Frame149.Size = UDim2.fromOffset(5, 22.206434611210561)
+
+Frame150.Size = UDim2.fromOffset(5, 21.637480521505644)
+
+Frame151.Size = UDim2.fromOffset(5, 21.080685251761786)
+
+Frame152.Size = UDim2.fromOffset(5, 20.544559883054031)
+
+Frame153.Size = UDim2.fromOffset(5, 20.037197840292219)
+
+Frame154.Size = UDim2.fromOffset(5, 19.566141287218912)
+
+Frame155.Size = UDim2.fromOffset(5, 19.138257030308019)
+
+Frame156.Size = UDim2.fromOffset(5, 18.759624015879922)
+
+Frame157.Size = UDim2.fromOffset(5, 18.435434308487984)
+
+Frame158.Size = UDim2.fromOffset(5, 18.169909210539593)
+
+Frame159.Size = UDim2.fromOffset(5, 17.966231927045186)
+
+Frame160.Size = UDim2.fromOffset(5, 17.826497899661859)
+
+Frame161.Size = UDim2.fromOffset(5, 17.751683635538654)
+
+Frame162.Size = UDim2.fromOffset(5, 17.741634543918938)
+
+Frame163.Size = UDim2.fromOffset(5, 17.795071972287619)
+
+Frame164.Size = UDim2.fromOffset(5, 17.909619309489081)
+
+Frame165.Size = UDim2.fromOffset(5, 18.081846701160103)
+
+Frame166.Size = UDim2.fromOffset(5, 18.307333608457618)
+
+Frame167.Size = UDim2.fromOffset(5, 18.580748139719859)
+
+Frame168.Size = UDim2.fromOffset(5, 18.895941801467245)
+
+Frame169.Size = UDim2.fromOffset(5, 19.246058054807182)
+
+Frame170.Size = UDim2.fromOffset(5, 19.623652830248027)
+
+Frame171.Size = UDim2.fromOffset(5, 20.020824952085796)
+
+Frame172.Size = UDim2.fromOffset(5, 20.42935425630948)
+
+Frame173.Size = UDim2.fromOffset(5, 20.840845056197221)
+
+Frame174.Size = UDim2.fromOffset(5, 21.246872519638796)
+
+Frame175.Size = UDim2.fromOffset(5, 21.639129473238512)
+
+Frame176.Size = UDim2.fromOffset(5, 22.009571141252653)
+
+Frame177.Size = UDim2.fromOffset(5, 22.350555362517518)
+
+Frame178.Size = UDim2.fromOffset(5, 22.654975905130339)
+
+Frame179.Size = UDim2.fromOffset(5, 22.916386615465527)
+
+Frame180.Size = UDim2.fromOffset(5, 23.129114293169675)
+
+Frame181.Size = UDim2.fromOffset(5, 23.288358374460653)
+
+Frame182.Size = UDim2.fromOffset(5, 23.390275729142097)
+
+Frame183.Size = UDim2.fromOffset(5, 23.432049128467064)
+
+Frame184.Size = UDim2.fromOffset(5, 23.411938217093617)
+
+Frame185.Size = UDim2.fromOffset(5, 23.329312118210439)
+
+Frame186.Size = UDim2.fromOffset(5, 23.18466311147683)
+
+Frame187.Size = UDim2.fromOffset(5, 22.979601143475954)
+
+Frame188.Size = UDim2.fromOffset(5, 22.716829254519912)
+
+Frame189.Size = UDim2.fromOffset(5, 22.400100328397222)
+
+Frame190.Size = UDim2.fromOffset(5, 22.034155887569341)
+
+Frame78.Position = UDim2.fromOffset(415.45649254110583, 161.52276296233291)
+
+Frame78.Rotation = -4.7964747729087351
+
+Frame79.Position = UDim2.fromOffset(414.44433822328403, 148.56244254392658)
+
+Frame79.Rotation = -4.1345854690751516
+
+Frame80.Position = UDim2.fromOffset(413.94080698670177, 135.57945277307712)
+
+Frame80.Rotation = -0.30749803161710471
+
+Frame81.Position = UDim2.fromOffset(414.59515881209887, 122.6161917233182)
+
+Frame81.Rotation = 6.0868777550048589
+
+UIGradient2.Rotation = 265.3125
+
+Frame5.Position = UDim2.new(0.87195342638940332, 2.3697619429450518, 1.1, 0)
+
+Frame19.Position = UDim2.new(0.16041861407076241, 7.1452219923962099, 1.1, 0)
+
+Frame31.BackgroundTransparency = 0.86711265492459255
+
+Frame41.Position = UDim2.new(0.23139336042608027, -7.3775292407106132, 0.45956178804783454, 0)
+
+Frame21.Position = UDim2.new(0.68253887929512047, -7.1740526169409895, -0.0070147176836967695, 0)
+
+ImageLabel.Position = UDim2.fromOffset(220, 78.574588923599038)
+
+Frame72.Position = UDim2.fromOffset(397.86085337371958, 160.00121020301228)
+
+Frame72.Rotation = -0.99661455734004489
+
+Frame73.Position = UDim2.fromOffset(398.08291606727192, 144.01057907706502)
+
+Frame73.Rotation = 2.5878509792621216
+
+Frame74.Position = UDim2.fromOffset(399.5442803237467, 128.09474512346338)
+
+Frame74.Rotation = 7.904328027767475
+
+Frame75.Position = UDim2.fromOffset(402.44191672278311, 112.3753012359149)
+
+Frame75.Rotation = 12.984366475994209
+
+Frame76.Position = UDim2.fromOffset(406.37750366265664, 96.87086139037504)
+
+Frame76.Rotation = 15.501475081579608
+
+Frame77.Position = UDim2.fromOffset(410.39753525727269, 81.386375776063232)
+
+Frame77.Rotation = 13.605815445537619
+
+Frame191.Size = UDim2.fromOffset(5, 11.959860108060262)
+
+Frame192.Size = UDim2.fromOffset(5, 12.243981297252098)
+
+Frame193.Size = UDim2.fromOffset(5, 12.550200231666663)
+
+Frame194.Size = UDim2.fromOffset(5, 12.873883783118901)
+
+Frame195.Size = UDim2.fromOffset(5, 13.210187849389953)
+
+Frame196.Size = UDim2.fromOffset(5, 13.554117992385581)
+
+Frame197.Size = UDim2.fromOffset(5, 13.900591888562884)
+
+Frame198.Size = UDim2.fromOffset(5, 14.244502832087038)
+
+Frame199.Size = UDim2.fromOffset(5, 14.580783518476251)
+
+Frame200.Size = UDim2.fromOffset(5, 14.904469333134502)
+
+Frame201.Size = UDim2.fromOffset(5, 15.210760375198397)
+
+Frame202.Size = UDim2.fromOffset(5, 15.495081462464231)
+
+Frame203.Size = UDim2.fromOffset(5, 15.753139387628103)
+
+Frame204.Size = UDim2.fromOffset(5, 15.980976729369633)
+
+Frame205.Size = UDim2.fromOffset(5, 16.175021563536429)
+
+Frame206.Size = UDim2.fromOffset(5, 16.332132469336958)
+
+Frame207.Size = UDim2.fromOffset(5, 16.449638282423429)
+
+Frame208.Size = UDim2.fromOffset(5, 16.525372110355079)
+
+Frame209.Size = UDim2.fromOffset(5, 16.557699195406762)
+
+Frame210.Size = UDim2.fromOffset(5, 16.545538284187291)
+
+Frame211.Size = UDim2.fromOffset(5, 16.488376242156818)
+
+Frame212.Size = UDim2.fromOffset(5, 16.386275732930791)
+
+Frame213.Size = UDim2.fromOffset(5, 16.239875866241608)
+
+Frame214.Size = UDim2.fromOffset(5, 16.050385803581687)
+
+Frame215.Size = UDim2.fromOffset(5, 15.819571395844296)
+
+Frame216.Size = UDim2.fromOffset(5, 15.549735011679239)
+
+Frame217.Size = UDim2.fromOffset(5, 15.243688797769046)
+
+Frame218.Size = UDim2.fromOffset(5, 14.904721691810082)
+
+Frame219.Size = UDim2.fromOffset(5, 14.536560584689706)
+
+Frame220.Size = UDim2.fromOffset(5, 14.143326099269501)
+
+Frame221.Size = UDim2.fromOffset(5, 13.729483518458343)
+
+Frame222.Size = UDim2.fromOffset(5, 13.299789454097647)
+
+Frame223.Size = UDim2.fromOffset(5, 12.859234899873661)
+
+Frame224.Size = UDim2.fromOffset(5, 12.412985355391902)
+
+Frame225.Size = UDim2.fromOffset(5, 11.966318744166189)
+
+Frame226.Size = UDim2.fromOffset(5, 11.524561875157612)
+
+Frame227.Size = UDim2.fromOffset(5, 11.093026215322354)
+
+Frame228.Size = UDim2.fromOffset(5, 10.676943749174754)
+
+Frame229.Size = UDim2.fromOffset(5, 10.281403700540697)
+
+Frame230.Size = UDim2.fromOffset(5, 9.9112908814746223)
+
+Frame231.Size = UDim2.fromOffset(5, 9.5712264138651779)
+
+Frame232.Size = UDim2.fromOffset(5, 9.2655115407934296)
+
+Frame233.Size = UDim2.fromOffset(5, 8.9980752075779229)
+
+Frame234.Size = UDim2.fromOffset(5, 8.7724260470902493)
+
+Frame235.Size = UDim2.fromOffset(5, 8.5916093509018072)
+
+Frame236.Size = UDim2.fromOffset(5, 8.4581695477665768)
+
+Frame237.Size = UDim2.fromOffset(5, 8.3741186445823228)
+
+Frame238.Size = UDim2.fromOffset(5, 8.3409110131046731)
+
+Frame239.Size = UDim2.fromOffset(5, 8.3594248291839062)
+
+Frame240.Size = UDim2.fromOffset(5, 8.4299503910767672)
+
+Frame241.Size = UDim2.fromOffset(5, 8.5521854604248215)
+
+Frame242.Size = UDim2.fromOffset(5, 8.7252376847890059)
+
+Frame243.Size = UDim2.fromOffset(5, 8.9476340752105372)
+
+Frame244.Size = UDim2.fromOffset(5, 9.2173374271633683)
+
+Frame245.Size = UDim2.fromOffset(5, 9.5317694895013645)
+
+Frame246.Size = UDim2.fromOffset(5, 9.8878406045962048)
+
+Frame247.Size = UDim2.fromOffset(5, 10.281985464793673)
+
+Frame248.Size = UDim2.fromOffset(5, 10.710204556529497)
+
+Frame249.Size = UDim2.fromOffset(5, 11.168110794833156)
+
+Frame250.Size = UDim2.fromOffset(5, 11.650980788337725)
+
+Frame251.Size = UDim2.fromOffset(5, 12.153810119063069)
+
+Frame252.Size = UDim2.fromOffset(5, 12.671371972822374)
+
+Frame253.Size = UDim2.fromOffset(5, 13.198278415704449)
+
+Frame254.Size = UDim2.fromOffset(5, 13.729043580193034)
+
+Frame255.Size = UDim2.fromOffset(5, 14.258148001486139)
+
+Frame256.Size = UDim2.fromOffset(5, 14.780103330750148)
+
+Frame257.Size = UDim2.fromOffset(5, 15.289516647552357)
+
+Frame258.Size = UDim2.fromOffset(5, 15.781153598615937)
+
+Frame259.Size = UDim2.fromOffset(5, 16.249999604273604)
+
+Frame260.Size = UDim2.fromOffset(5, 16.691318397388383)
+
+Frame261.Size = UDim2.fromOffset(5, 17.100707191778895)
+
+Frame262.Size = UDim2.fromOffset(5, 17.474147817942765)
+
+Frame263.Size = UDim2.fromOffset(5, 17.808053212621751)
+
+Frame264.Size = UDim2.fromOffset(5, 18.099308704907447)
+
+Frame265.Size = UDim2.fromOffset(5, 18.345307604467592)
+
+Frame266.Size = UDim2.fromOffset(5, 18.543980666320394)
+
+Frame267.Size = UDim2.fromOffset(5, 18.693819080565394)
+
+Frame268.Size = UDim2.fromOffset(5, 18.793890713700581)
+
+Frame269.Size = UDim2.fromOffset(5, 18.843849409670597)
+
+Frame270.Size = UDim2.fromOffset(5, 18.843937242615386)
+
+Frame271.Size = UDim2.fromOffset(5, 18.794979698409076)
+
+Frame272.Size = UDim2.fromOffset(5, 18.698373847466566)
+
+Frame273.Size = UDim2.fromOffset(5, 18.556069655918325)
+
+Frame274.Size = UDim2.fromOffset(5, 18.370544665089572)
+
+Frame275.Size = UDim2.fromOffset(5, 18.144772349267221)
+
+Frame276.Size = UDim2.fromOffset(5, 17.882184538029406)
+
+Frame277.Size = UDim2.fromOffset(5, 17.586628361026182)
+
+Frame278.Size = UDim2.fromOffset(5, 17.262318239170607)
+
+Frame22.Position = UDim2.new(0.78409497207364809, -7.8574299431369505, 1.1, 0)
+
+Frame68.Position = UDim2.fromOffset(49.649644404171305, 161.00877328672061)
+
+Frame68.Rotation = -2.8688982228423683
+
+Frame69.Position = UDim2.fromOffset(48.438584468094092, 147.07066324070288)
+
+Frame69.Rotation = -7.0628344125708944
+
+Frame70.Position = UDim2.fromOffset(46.266913677835007, 133.24763513295099)
+
+Frame70.Rotation = -10.794144230168245
+
+Frame71.Position = UDim2.fromOffset(43.504777499768387, 119.52356319562224)
+
+Frame71.Rotation = -11.96475550448317
+
+Frame3.Position = UDim2.new(0.93549368632063856, -6.8306627087149794, 1.1, 0)
+
+Frame62.Position = UDim2.fromOffset(30.421260412545603, 160.51184003477343)
+
+Frame62.Rotation = 3.2198870547964202
+
+Frame63.Position = UDim2.fromOffset(30.963100831282233, 145.52464943471765)
+
+Frame63.Rotation = 0.92120308155995434
+
+Frame64.Position = UDim2.fromOffset(30.550028087126446, 130.54462857518908)
+
+Frame64.Rotation = -4.0802546132936595
+
+Frame65.Position = UDim2.fromOffset(28.663644239310923, 115.68663905687846)
+
+Frame65.Rotation = -10.390971011359376
+
+Frame66.Position = UDim2.fromOffset(25.277410428248505, 101.09057703228841)
+
+Frame66.Rotation = -15.731739450801095
+
+Frame67.Position = UDim2.fromOffset(20.966723938753155, 86.725576010870057)
+
+Frame67.Rotation = -17.675429868530045
+
+Frame8.Position = UDim2.new(0.30709419242215935, -4.9965647949226764, 0.31219453063363356, 0)
+
+Frame34.BackgroundTransparency = 0.83000042403607965
+
+Frame52.Position = UDim2.fromOffset(187.4375, 90.99058157240286)
+
+Frame53.Position = UDim2.fromOffset(24.3, 7.1220218537860509)
+
+Frame46.Position = UDim2.new(0.15040269579086796, 2.6840278396619652, 1.1, 0)
+
+Frame45.Position = UDim2.new(0.38000046842952151, 7.9643055261841917, 1.1, 0)
+
+Frame11.Position = UDim2.new(0.85235449133641261, 2.9682197852047736, 1.1, 0)
+
+Frame32.BackgroundTransparency = 0.94794983787420595
+
+Frame44.Position = UDim2.new(0.29684703446404703, 4.7529899763252068, 1.1, 0)
+
+Frame6.Position = UDim2.new(0.34233653293980487, -0.52867862369048313, 1.1, 0)
+
+Frame35.Position = UDim2.new(0.87153818516954029, 2.4474845285675242, 1.1, 0)
+
+Frame40.Position = UDim2.new(0.87406683736711288, -3.8225114468181141, -0.037985132043250935, 0)
+
+Frame16.Position = UDim2.new(0.55610806918418698, -5.7715726326614458, 1.1, 0)
+
+Frame42.Position = UDim2.new(0.19110834196428989, -5.0269469716369866, 1.1, 0)
+
+Frame36.Position = UDim2.new(0.95088547773946619, 1.7623612402264581, 1.1, 0)
+
+Frame38.Position = UDim2.new(0.61888481984396315, 0.26684013844963406, 1.1, 0)
+
+Frame39.Position = UDim2.new(0.65114936884921104, -7.4719208645061261, 1.1, 0)
+
+Frame43.Position = UDim2.new(0.5175516031349241, -7.9688906705697278, 1.1, 0)
+
+Frame57.Position = UDim2.fromOffset(379.1875, 109.00882957618897)
+
+Frame58.Position = UDim2.fromOffset(3.75, 5.3258496221976923)
+
+Frame18.Position = UDim2.new(0.97913044079757761, 3.1179766667151934, 1.1, 0)
+
+Frame24.Position = UDim2.new(0.9665253369406045, 7.2885598793925137, 1.1, 0)
+
+Frame17.Position = UDim2.new(0.32000769077147923, 4.6312619119220484, 0.045388289487111599, 0)
+
+Frame15.Position = UDim2.new(0.37778016338930392, -7.8229317765891242, 0.1362354612120904, 0)
+
+Frame30.BackgroundTransparency = 0.83794797892981021
+
+Frame23.Position = UDim2.new(0.42181932124017324, 5.7748680002252994, 1.1, 0)
+
+Frame20.Position = UDim2.new(0.75691514263335213, 1.6145815879847891, 1.1, 0)
+
+Frame13.Position = UDim2.new(0.28168050024772978, -3.2796140720956188, 1.1, 0)
+
+Frame10.Position = UDim2.new(0.96317394251304478, -7.6222369252264155, 0.068848610679904443, 0)
+
+Frame7.Position = UDim2.new(0.40170297138737793, 7.8441592810165197, -0.083884824242421, 0)
+
+Frame33.BackgroundTransparency = 0.89795430996458814
+
+Frame4.Position = UDim2.new(0.29572827687018216, 4.0480137435240007, 0.067907065073969375, 0)
+
+Frame29.BackgroundTransparency = 0.92630057773910468
+
+Frame9.Position = UDim2.new(0.53907065458507342, 4.0895100330136014, 1.1, 0)
+
+Frame12.Position = UDim2.new(0.17787389035640094, 4.4828919454361227, 1.1, 0)
+end)
